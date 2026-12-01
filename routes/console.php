@@ -60,28 +60,28 @@ Artisan::command('copias', function(){
 
 Artisan::command('bienestar', function(){
 
-    $this->info('Creando 2000 tramite de vivienda bienestar.');
+    $this->info('Creando 400 tramite de vivienda bienestar.');
 
-    $progressBar = $this->getOutput()->createProgressBar(2000);
+    $progressBar = $this->getOutput()->createProgressBar(400);
 
-    for ($i=0; $i < 2000; $i++) {
+    for ($i=0; $i < 400; $i++) {
 
         $tramite = Tramite::make();
 
         $tramite->id_servicio = 78;
         $tramite->cantidad = 1;
         $tramite->solicitante = 'Usuario';
-        $tramite->nombre_solicitante = 'Vivienda para el bienestar';
+        $tramite->nombre_solicitante = 'Municipio de Aquila';
         $tramite->monto = 331;
         $tramite->seccion = 'Propiedad';
         $tramite->tipo_servicio = 'ordinario';
-        $tramite->distrito = 1;
+        $tramite->distrito = 15;
         $tramite->tipo_tramite = 'normal';
         $tramite->estado = 'nuevo';
         $tramite->año = '2026';
-        $tramite->usuario = 2;
-        $tramite->fecha_entrega = '2026-02-16';
-        $tramite->numero_control = (Tramite::where('año', '2026')->where('usuario', 2)->max('numero_control') ?? 0) + 1;
+        $tramite->usuario = 8;
+        $tramite->fecha_entrega = '2026-12-01';
+        $tramite->numero_control = (Tramite::where('año', '2026')->where('usuario', 8)->max('numero_control') ?? 0) + 1;
         $tramite->creado_por = 1;
 
         $array = (new LineaCapturaApi($tramite))->generarLineaDeCaptura();
