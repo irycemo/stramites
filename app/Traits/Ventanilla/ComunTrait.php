@@ -505,7 +505,7 @@ trait ComunTrait
 
             }
 
-            if($this->modelo_editar->servicio->categoria->nombre == 'Cancelación - Gravamenes'){
+            if($this->modelo_editar->servicio->categoria->nombre == 'Cancelación - Gravamenes' && ! empty($this->modelo_editar->folio_real)){
 
                 $this->consultarGravamen();
 
