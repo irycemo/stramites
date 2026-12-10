@@ -1036,7 +1036,7 @@
 
                             <p>Adicionado por:</p>
 
-                            <div class="flex space-x-2 flex-row">
+                            <div class="flex space-x-2 flex-wrap">
 
                                 @foreach ($modelo_editar->adicionadoPor as $item)
 
